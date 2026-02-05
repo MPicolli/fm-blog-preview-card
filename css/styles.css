@@ -1,0 +1,163 @@
+@font-face {
+  font-family: "Figtree";
+  src: url("../assets/fonts/Figtree-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+}
+
+:root {
+  /* Colors */
+  --color-yellow: #f4d04e;
+  --color-gray-950: #111;
+  --color-gray-500: #6b6b6b;
+  --color-white: #fff;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: 1.6rem; /* Restaura o padrão 16px */
+  font-family: "Figtree", sans-serif;
+  line-height: 1.5;
+  min-height: 100dvh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Main */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-yellow);
+}
+
+.container {
+  margin: auto;
+}
+
+.card {
+  background-color: var(--color-white);
+  max-width: 38.4rem;
+  min-height: 52.2rem;
+  box-shadow: 0.8rem 0.8rem 0 0 #000;
+  border: 1px solid var(--color-gray-950);
+  border-radius: 2rem;
+  padding: 2.4rem;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translate(-0.4rem, -0.4rem);
+  box-shadow: 1.2rem 1.2rem 0 0 var(--color-gray-950);
+}
+
+.card:active {
+  transform: translate(0.8rem, 0.8rem);
+  box-shadow: none;
+}
+
+.card img {
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+.card-content {
+  margin-top: 2.4rem;
+}
+
+.status {
+  display: inline-block;
+  color: var(--color-gray-950);
+  background-color: var(--color-yellow);
+  border-radius: 0.4rem;
+  font-weight: 800;
+  font-size: 1.4rem;
+  line-height: 1.5;
+  letter-spacing: 0px;
+  padding: 0.4rem 1.2rem;
+  margin-bottom: 1.2rem;
+}
+
+.published-date {
+  color: var(--color-gray-950);
+  font-size: 1.4rem;
+  line-height: 1.5;
+  letter-spacing: 0px;
+  margin-bottom: 1.2rem;
+}
+
+.card-content h1 {
+  color: var(--color-gray-950);
+  font-size: 2.4rem;
+  line-height: 1.5;
+  letter-spacing: 0px;
+  margin-bottom: 1.2rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.card-content h1:hover,
+.card-content h1:focus {
+  color: var(--color-yellow);
+}
+
+.card-content h1:active {
+  transform: translate(2px, 2px);
+  color: var(--color-gray-950);
+}
+
+.description {
+  color: var(--color-gray-500);
+  font-size: 1.6rem;
+  line-height: 1.5;
+  letter-spacing: 0px;
+  margin-bottom: 2.4rem;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+}
+
+.author .author-name {
+  color: var(--color-gray-950);
+  font-size: 1.4rem;
+  line-height: 1.5;
+  letter-spacing: 0px;
+  font-weight: 800;
+  margin: 0.55rem 0 0.55rem 1.2rem;
+}
+
+.author img {
+  width: 3.2rem;
+  height: 3.2rem;
+  object-fit: cover;
+}
